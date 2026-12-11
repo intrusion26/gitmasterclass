@@ -1,3 +1,3 @@
 # gitmasterclass
-Task for day one 
-doctype
+
+Task for day 2 #Added by Mary
